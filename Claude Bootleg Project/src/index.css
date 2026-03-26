@@ -1,0 +1,38 @@
+
+header {
+
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+    height: 80px;
+    background-color: g
+}
+
+body {
+
+  background-color: blue;
+}
+
+#chat-area {
+
+  background-color: var(--color-surface-dark);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+#chat-area > textarea {
+
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text-main-dark);
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  padding: 1.5rem;
+  resize: none;
+  outline: none;
+  background-color: darkslategray;
+}
